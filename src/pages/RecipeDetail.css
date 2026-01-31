@@ -1,0 +1,252 @@
+.recipe-detail {
+    height: 100vh;
+    background: #212121;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Make the header sticky and fixed at top */
+.recipe-detail .header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    flex-shrink: 0;
+}
+
+.recipe-detail__scrollable {
+    flex: 1;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.recipe-detail__loading {
+    padding: 24px;
+    text-align: center;
+    color: #a0a0a0;
+}
+
+.recipe-detail__hero {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.recipe-detail__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.recipe-detail__content {
+    padding: 16px;
+    padding-bottom: 40px;
+}
+
+.recipe-detail__header {
+    margin-bottom: 16px;
+}
+
+.recipe-detail__title {
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 4px 0;
+}
+
+.recipe-detail__missing {
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 14px;
+    color: #ff7b00;
+    margin: 0;
+}
+
+/* Times */
+.recipe-detail__times {
+    margin-bottom: 16px;
+}
+
+.recipe-detail__time-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.recipe-detail__time-label {
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 14px;
+    color: #a0a0a0;
+    font-style: italic;
+}
+
+.recipe-detail__time-value {
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+/* Servings */
+.recipe-detail__servings {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.recipe-detail__servings-label {
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.recipe-detail__servings-control {
+    display: flex;
+    align-items: center;
+    background: #ff7b00;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.recipe-detail__servings-btn {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+    width: 36px;
+    height: 36px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.recipe-detail__servings-btn:hover {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.recipe-detail__servings-value {
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    min-width: 32px;
+    text-align: center;
+    background: #212121;
+    padding: 8px 0;
+}
+
+/* Tabs */
+.recipe-detail__tabs {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.recipe-detail__tab {
+    background: none;
+    border: none;
+    color: #a0a0a0;
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 0;
+    cursor: pointer;
+    position: relative;
+}
+
+.recipe-detail__tab--active {
+    color: #ff7b00;
+}
+
+.recipe-detail__tab--active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #ff7b00;
+}
+
+/* Ingredients List */
+.recipe-detail__ingredients {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px 0;
+}
+
+.recipe-detail__ingredient {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.recipe-detail__ingredient-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.recipe-detail__ingredient-name {
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.recipe-detail__ingredient-name--missing {
+    color: #a0a0a0;
+}
+
+.recipe-detail__substitution {
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 12px;
+    color: #ff7b00;
+}
+
+.recipe-detail__ingredient-qty {
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 14px;
+    color: #a0a0a0;
+    white-space: nowrap;
+}
+
+/* Nutrients */
+.recipe-detail__nutrients {
+    padding: 24px;
+    text-align: center;
+}
+
+.recipe-detail__nutrients-placeholder {
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 14px;
+    color: #6d6d6d;
+    margin: 0;
+}
+
+/* Add Missing Button */
+.recipe-detail__add-missing {
+    width: 100%;
+    background: #2a2a2a;
+    border: 1px solid #6d6d6d;
+    border-radius: 8px;
+    color: #ffffff;
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 14px;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.recipe-detail__add-missing:hover {
+    border-color: #ff7b00;
+    background: #3a3a3a;
+}

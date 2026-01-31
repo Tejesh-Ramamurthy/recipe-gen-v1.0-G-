@@ -1,0 +1,124 @@
+.shopping-list {
+    min-height: 100vh;
+    background: #212121;
+    padding-bottom: 140px;
+    /* Extra space for quantity row */
+}
+
+.shopping-list__content {
+    padding: 0 16px;
+}
+
+.shopping-list__section {
+    margin-bottom: 24px;
+}
+
+.shopping-list__section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.shopping-list__section-title {
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #a0a0a0;
+    margin: 0 0 12px 0;
+}
+
+.shopping-list__section-title--italic {
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+.shopping-list__clear {
+    background: #2a2a2a;
+    border: 1px solid #6d6d6d;
+    border-radius: 6px;
+    color: #ffffff;
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 12px;
+    padding: 6px 12px;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+}
+
+.shopping-list__clear:hover {
+    border-color: #ff7b00;
+}
+
+.shopping-list__items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.shopping-list__item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 0;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.shopping-list__item--bought {
+    opacity: 0.7;
+}
+
+.shopping-list__item-name {
+    flex: 1;
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.shopping-list__item--bought .shopping-list__item-name {
+    text-decoration: line-through;
+    color: #a0a0a0;
+}
+
+.shopping-list__item-qty {
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 14px;
+    color: #a0a0a0;
+    white-space: nowrap;
+}
+
+.shopping-list__empty {
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 14px;
+    color: #6d6d6d;
+    text-align: center;
+    padding: 24px;
+    margin: 0;
+}
+
+.shopping-list__move-pantry {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #2a2a2a;
+    border: 1px solid #6d6d6d;
+    border-radius: 8px;
+    color: #ffffff;
+    font-family: 'Satoshi Variable', sans-serif;
+    font-size: 14px;
+    padding: 14px;
+    margin-top: 16px;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.shopping-list__move-pantry:hover {
+    border-color: #ff7b00;
+    background: #3a3a3a;
+}
+
+.shopping-list__move-icon {
+    width: 20px;
+    height: 20px;
+}
